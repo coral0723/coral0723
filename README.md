@@ -1,7 +1,7 @@
 # 김산호 | Sanho Kim  
 ## Frontend Developer
 
-> #### “사소한 경험이라도 배움으로 이어가려 합니다.”
+“사소한 경험이라도 배움으로 이어가려 합니다.”
 
 ## Latest Blog Posts
 
